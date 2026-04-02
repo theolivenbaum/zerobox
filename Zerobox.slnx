@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Zerobox.Tests/Zerobox.Tests.csproj" />
+  <Project Path="Zerobox/Zerobox.csproj" />
+</Solution>
